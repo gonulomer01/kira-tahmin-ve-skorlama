@@ -1,0 +1,4 @@
+Model,MAE (TL),RMSE (TL),R2 Skoru
+Doğrusal Regresyon,910.71,1164.81,0.9654
+Gradyan Artırma,1303.01,1686.69,0.9273
+Rastgele Orman,2099.11,2749.54,0.8069
